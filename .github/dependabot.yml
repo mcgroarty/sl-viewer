@@ -1,0 +1,16 @@
+version: 2
+updates:
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+
+  - package-ecosystem: pip
+    directory: "/.github/python"
+    schedule:
+      interval: daily
+    assignees: [mcgroarty]
+    groups:
+      python-dependencies:
+        patterns: ["*"]

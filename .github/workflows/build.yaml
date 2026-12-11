@@ -132,7 +132,7 @@ jobs:
           path: .master-message-template
 
       - name: Install autobuild and python dependencies
-        run: pip3 install autobuild llsd
+        run: pip3 install -r .github/python/requirements.txt
 
       - name: Cache autobuild packages
         id: cache-installables
